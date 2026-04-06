@@ -1,0 +1,14 @@
+
+@font-face {
+    font-family: 'TorsilpKanittha';
+    src: url('/src/assets/font/TorsilpKanittha.ttf') format('truetype'); 
+    font-weight: normal;
+    font-style: normal;
+  }
+  body {
+    font-family: 'TorsilpKanittha', sans-serif;
+    font-weight: 500; 
+    font-size: 30px;
+    color: var(--v-theme-text);
+  }
+  
